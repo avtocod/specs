@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog][keepachangelog] and this project adheres to [Semantic Versioning][semver].
 
+## Unreleased
+
+### Changed
+
+- Field with path `restrictions.registration_actions.items[].date.start` also fillable by `wanted.restrict.basalt`
+- Field with path `restrictions.registration_actions.items[].initiator.name` also fillable by `wanted.restrict.basalt`
+- Field with path `restrictions.registration_actions.items[].initiator.region.name` also fillable by `wanted.restrict.basalt`
+- Field with path `restrictions.registration_actions.items[].restrict.type` also fillable by `wanted.restrict.basalt`
+- Field with path `restrictions.registration_actions.items[].restrict.reason` also fillable by `wanted.restrict.basalt`
+- Field with path `restrictions.registration_actions.items[].restrict.number` also fillable by `wanted.restrict.basalt`
+- Field with path `restrictions.registration_actions.items[].restrict.executive_procedure` also fillable by `wanted.restrict.basalt`
+- Field with path `restrictions.registration_actions.items[].actuality.date` also fillable by `wanted.restrict.basalt`
+- Field with path `restrictions.registration_actions.items[].restrict.contact` also fillable by `wanted.restrict.basalt`
+
 ## v5.37.0
 
 ### Added

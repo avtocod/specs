@@ -12343,7 +12343,8 @@
                                                     "2015-07-13 00:00:00"
                                                 ],
                                                 "fillable_by": [
-                                                    "gibdd.restrict"
+                                                    "gibdd.restrict",
+                                                    "wanted.restrict.basalt"
                                                 ]
                                             },
                                             "end": {
@@ -12420,7 +12421,8 @@
                                                 "fillable_by": [
                                                     "gibdd.restrict",
                                                     "base.basalt",
-                                                    "base.granit"
+                                                    "base.granit",
+                                                    "wanted.restrict.basalt"
                                                 ]
                                             },
                                             "region": {
@@ -12439,7 +12441,8 @@
                                                         "fillable_by": [
                                                             "gibdd.restrict",
                                                             "base.basalt",
-                                                            "base.granit"
+                                                            "base.granit",
+                                                            "wanted.restrict.basalt"
                                                         ]
                                                     }
                                                 }
@@ -12462,7 +12465,8 @@
                                                 "fillable_by": [
                                                     "gibdd.restrict",
                                                     "base.basalt",
-                                                    "base.granit"
+                                                    "base.granit",
+                                                    "wanted.restrict.basalt"
                                                 ]
                                             },
                                             "reason": {
@@ -12477,7 +12481,8 @@
                                                 "fillable_by": [
                                                     "gibdd.restrict",
                                                     "base.basalt",
-                                                    "base.granit"
+                                                    "base.granit",
+                                                    "wanted.restrict.basalt"
                                                 ]
                                             },
                                             "number": {
@@ -12492,7 +12497,8 @@
                                                 "fillable_by": [
                                                     "gibdd.restrict",
                                                     "base.basalt",
-                                                    "base.granit"
+                                                    "base.granit",
+                                                    "wanted.restrict.basalt"
                                                 ]
                                             },
                                             "executive_procedure": {
@@ -12507,7 +12513,8 @@
                                                 "fillable_by": [
                                                     "gibdd.restrict",
                                                     "base.basalt",
-                                                    "base.granit"
+                                                    "base.granit",
+                                                    "wanted.restrict.basalt"
                                                 ]
                                             },
                                             "contact": {
@@ -12521,7 +12528,8 @@
                                                 ],
                                                 "fillable_by": [
                                                     "base.basalt",
-                                                    "base.granit"
+                                                    "base.granit",
+                                                    "wanted.restrict.basalt"
                                                 ]
                                             }
                                         }
@@ -12546,7 +12554,8 @@
                                                 "fillable_by": [
                                                     "base.basalt",
                                                     "base.granit",
-                                                    "gibdd.restrict"
+                                                    "gibdd.restrict",
+                                                    "wanted.restrict.basalt"
                                                 ]
                                             }
                                         }

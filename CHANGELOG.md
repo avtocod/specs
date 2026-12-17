@@ -4,6 +4,34 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog][keepachangelog] and this project adheres to [Semantic Versioning][semver].
 
+## Unreleased
+
+### Added
+
+- Source `insurance.history.base.osago`
+- Field with path `insurance_history.osago.contracts.items[].policy.series`
+- Field with path `insurance_history.osago.contracts.items[].policy.number`
+- Field with path `insurance_history.osago.contracts.items[].statements.items[].vehicle_count`
+- Field with path `insurance_history.osago.contracts.items[].statements.items[].accident.address_gar`
+- Field with path `insurance_history.osago.contracts.items[].statements.items[].claim_application_date`
+- Field with path `insurance_history.osago.contracts.items[].statements.items[].accident.is_glonass_accident`
+- Field with path `insurance_history.osago.contracts.items[].statements.items[].is_offender_liable`
+- Field with path `insurance_history.osago.contracts.items[].statements.items[].is_transfer_right_claim`
+- Field with path `insurance_history.osago.statements.items[].vehicle_count`
+- Field with path `insurance_history.osago.statements.items[].accident.address_gar`
+- Field with path `insurance_history.osago.statements.items[].claim_application_date`
+- Field with path `insurance_history.osago.statements.items[].accident.is_glonass_accident`
+- Field with path `insurance_history.osago.statements.items[].is_offender_liable`
+- Field with path `insurance_history.osago.statements.items[].is_transfer_right_claim`
+- Field with path `insurance_history.osago.contracts.items[].vehicle.identifiers.reg_num`
+
+### Changed
+
+- Fields `accidents.insurance_statements.*` also fillable by `insurance.history.base.osago`
+- Field with path `insurance_history.date.update` also fillable by `insurance.history.base.osago`
+- Field with path `insurance_history.osago.actuality.date` also fillable by `insurance.history.base.osago`
+- OSAGO statement/contract statement fields also fillable by `insurance.history.base.osago`
+
 ## v5.38.0
 
 ### Changed

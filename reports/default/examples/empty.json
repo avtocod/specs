@@ -1103,6 +1103,10 @@
                             },
                             "kbm": null
                         },
+                        "policy": {
+                            "series": null,
+                            "number": null
+                        },
                         "owner": {
                             "tin": null,
                             "dob": null,
@@ -1120,11 +1124,15 @@
                         "statements": {
                             "items": [
                                 {
+                                    "vehicle_count": null,
                                     "accident": {
                                         "address": null,
+                                        "address_gar": null,
                                         "date": null,
-                                        "is_europrotocol": null
+                                        "is_europrotocol": null,
+                                        "is_glonass_accident": null
                                     },
+                                    "claim_application_date": null,
                                     "decisions": {
                                         "items": [
                                             {
@@ -1146,6 +1154,8 @@
                                             }
                                         ]
                                     },
+                                    "is_offender_liable": null,
+                                    "is_transfer_right_claim": null,
                                     "insurer": {
                                         "name": null
                                     },
@@ -1181,9 +1191,10 @@
                         },
                         "vehicle": {
                             "identifiers": {
+                                "vin": null,
                                 "body": null,
                                 "chassis": null,
-                                "vin": null
+                                "reg_num": null
                             }
                         },
                         "drivers": {
@@ -1204,11 +1215,15 @@
             "statements": {
                 "items": [
                     {
+                        "vehicle_count": null,
                         "accident": {
                             "address": null,
+                            "address_gar": null,
                             "date": null,
-                            "is_europrotocol": null
+                            "is_europrotocol": null,
+                            "is_glonass_accident": null
                         },
+                        "claim_application_date": null,
                         "decisions": {
                             "items": [
                                 {
@@ -1226,6 +1241,8 @@
                                 }
                             ]
                         },
+                        "is_offender_liable": null,
+                        "is_transfer_right_claim": null,
                         "insurer": {
                             "name": null
                         },

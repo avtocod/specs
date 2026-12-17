@@ -1291,6 +1291,9 @@
                         "insurer": {
                             "name": null
                         },
+                        "contract": {
+                            "addendum_number_key": null
+                        },
                         "statements": {
                             "items": [
                                 {
@@ -1329,21 +1332,34 @@
                                     "is_offender_liable": null,
                                     "is_subrogation": null,
                                     "is_transfer_right_claim": null,
+                                    "is_accident_reported_without_police": null,
                                     "vehicle": {
                                         "identifiers": {
+                                            "vin": null,
+                                            "body": null,
                                             "chassis": null,
-                                            "reg_num": null,
-                                            "vin": null
+                                            "reg_num": null
                                         }
                                     },
-                                    "other_vehicles": {
-                                        "items": [
-                                            {
-                                                "identifiers": {
-                                                    "reg_num": null
-                                                }
+                                    "culprit": {
+                                        "vehicle": {
+                                            "identifiers": {
+                                                "vin": null,
+                                                "body": null,
+                                                "chassis": null,
+                                                "reg_num": null
                                             }
-                                        ]
+                                        }
+                                    },
+                                    "victim": {
+                                        "vehicle": {
+                                            "identifiers": {
+                                                "vin": null,
+                                                "body": null,
+                                                "chassis": null,
+                                                "reg_num": null
+                                            }
+                                        }
                                     },
                                     "loss_types": {
                                         "items": [
@@ -1356,6 +1372,18 @@
                                         "items": [
                                             {
                                                 "name": null
+                                            }
+                                        ]
+                                    },
+                                    "other_vehicles": {
+                                        "items": [
+                                            {
+                                                "identifiers": {
+                                                    "vin": null,
+                                                    "body": null,
+                                                    "chassis": null,
+                                                    "reg_num": null
+                                                }
                                             }
                                         ]
                                     }
@@ -1423,7 +1451,8 @@
                         "vehicle_role": null,
                         "accident": {
                             "date": null,
-                            "type": null
+                            "type": null,
+                            "address": null
                         },
                         "decision": {
                             "description": null
@@ -1453,11 +1482,60 @@
                         "is_offender_liable": null,
                         "is_subrogation": null,
                         "is_transfer_right_claim": null,
+                        "is_accident_reported_without_police": null,
                         "vehicle": {
                             "identifiers": {
-                                "reg_num": null,
-                                "vin": null
+                                "vin": null,
+                                "body": null,
+                                "chassis": null,
+                                "reg_num": null
                             }
+                        },
+                        "culprit": {
+                            "vehicle": {
+                                "identifiers": {
+                                    "vin": null,
+                                    "body": null,
+                                    "chassis": null,
+                                    "reg_num": null
+                                }
+                            }
+                        },
+                        "victim": {
+                            "vehicle": {
+                                "identifiers": {
+                                    "vin": null,
+                                    "body": null,
+                                    "chassis": null,
+                                    "reg_num": null
+                                }
+                            }
+                        },
+                        "loss_types": {
+                            "items": [
+                                {
+                                    "name": null
+                                }
+                            ]
+                        },
+                        "vehicle_damaged_parts": {
+                            "items": [
+                                {
+                                    "name": null
+                                }
+                            ]
+                        },
+                        "other_vehicles": {
+                            "items": [
+                                {
+                                    "identifiers": {
+                                        "vin": null,
+                                        "body": null,
+                                        "chassis": null,
+                                        "reg_num": null
+                                    }
+                                }
+                            ]
                         }
                     }
                 ]

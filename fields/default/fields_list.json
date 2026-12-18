@@ -2231,7 +2231,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2241,7 +2242,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2302,6 +2304,26 @@
         ],
         "fillable_by": [
             "insurance.history.base"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.contracts.items[].policy.series",
+        "description": "История страхования ОСАГО: Серия полиса",
+        "types": [
+            "string"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.contracts.items[].policy.number",
+        "description": "История страхования ОСАГО: Номер полиса",
+        "types": [
+            "string"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2405,13 +2427,34 @@
         ]
     },
     {
+        "path": "insurance_history.osago.contracts.items[].statements.items[].vehicle_count",
+        "description": "История страхования ОСАГО: Количество транспортных средств в страховом случае",
+        "types": [
+            "integer"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
+        ]
+    },
+    {
         "path": "insurance_history.osago.contracts.items[].statements.items[].accident.address",
         "description": "История страхования ОСАГО: Адрес страхового случая",
         "types": [
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.contracts.items[].statements.items[].accident.address_gar",
+        "description": "История страхования ОСАГО: Адрес страхового случая в формате ГАР",
+        "types": [
+            "string"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2421,7 +2464,18 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.contracts.items[].statements.items[].claim_application_date",
+        "description": "История страхования ОСАГО: Дата подачи заявления о страховом случае",
+        "types": [
+            "string"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2431,7 +2485,8 @@
             "boolean"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2441,7 +2496,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2451,7 +2507,8 @@
             "boolean"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2461,7 +2518,8 @@
             "float"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2491,6 +2549,26 @@
         "fillable_by": []
     },
     {
+        "path": "insurance_history.osago.contracts.items[].statements.items[].is_offender_liable",
+        "description": "История страхования ОСАГО: Признак ответственности виновника",
+        "types": [
+            "boolean"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.contracts.items[].statements.items[].is_transfer_right_claim",
+        "description": "История страхования ОСАГО: Признак перехода права требования",
+        "types": [
+            "boolean"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
+        ]
+    },
+    {
         "path": "insurance_history.osago.contracts.items[].statements.items[].insurer.name",
         "description": "История страхования ОСАГО: Наименование страховщика по страховому случаю",
         "types": [
@@ -2517,7 +2595,18 @@
             "boolean"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.contracts.items[].statements.items[].accident.is_glonass_accident",
+        "description": "История страхования ОСАГО: Признак оформления страхового случая с использованием ГЛОНАСС",
+        "types": [
+            "boolean"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2527,7 +2616,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2537,7 +2627,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2547,7 +2638,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2557,7 +2649,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2567,7 +2660,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2577,7 +2671,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2587,7 +2682,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2597,7 +2693,18 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.statements.items[].vehicle_count",
+        "description": "История страхования ОСАГО: Количество транспортных средств в страховом случае",
+        "types": [
+            "integer"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2607,7 +2714,18 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.statements.items[].accident.address_gar",
+        "description": "История страхования ОСАГО: Адрес страхового случая в формате ГАР",
+        "types": [
+            "string"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2617,7 +2735,18 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.statements.items[].claim_application_date",
+        "description": "История страхования ОСАГО: Дата подачи заявления о страховом случае",
+        "types": [
+            "string"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2627,7 +2756,8 @@
             "boolean"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2637,7 +2767,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2647,7 +2778,8 @@
             "boolean"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2657,7 +2789,8 @@
             "float"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2668,6 +2801,26 @@
         ],
         "fillable_by": [
             "insurance.history.base"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.statements.items[].is_offender_liable",
+        "description": "История страхования ОСАГО: Признак ответственности виновника",
+        "types": [
+            "boolean"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.statements.items[].is_transfer_right_claim",
+        "description": "История страхования ОСАГО: Признак перехода права требования",
+        "types": [
+            "boolean"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2697,7 +2850,18 @@
             "boolean"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.statements.items[].accident.is_glonass_accident",
+        "description": "История страхования ОСАГО: Признак оформления страхового случая с использованием ГЛОНАСС",
+        "types": [
+            "boolean"
+        ],
+        "fillable_by": [
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2707,7 +2871,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2717,7 +2882,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2727,7 +2893,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2737,7 +2904,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2747,7 +2915,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2757,7 +2926,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2767,7 +2937,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -2777,7 +2948,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -4056,7 +4228,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -4066,7 +4239,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -4076,7 +4250,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -4086,7 +4261,8 @@
             "boolean"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -4096,7 +4272,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -4106,7 +4283,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -4116,7 +4294,8 @@
             "string"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -4126,7 +4305,8 @@
             "boolean"
         ],
         "fillable_by": [
-            "insurance.history.base"
+            "insurance.history.base",
+            "insurance.history.base.osago"
         ]
     },
     {
@@ -8875,6 +9055,16 @@
     {
         "path": "insurance_history.osago.contracts.items[].vehicle.identifiers.vin",
         "description": "История страхования ОСАГО: VIN ТС",
+        "types": [
+            "string"
+        ],
+        "fillable_by": [
+            "insurance.history.base"
+        ]
+    },
+    {
+        "path": "insurance_history.osago.contracts.items[].vehicle.identifiers.reg_num",
+        "description": "История страхования ОСАГО: Госномер ТС",
         "types": [
             "string"
         ],

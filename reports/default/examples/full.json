@@ -1365,6 +1365,10 @@
                             },
                             "kbm": 0.74
                         },
+                        "policy": {
+                            "series": "ААС",
+                            "number": "5065592083"
+                        },
                         "owner": {
                             "tin": "1233423534",
                             "dob": "****-05-14",
@@ -1382,11 +1386,15 @@
                         "statements": {
                             "items": [
                                 {
+                                    "vehicle_count": 2,
                                     "accident": {
                                         "address": "Иркутская обл.,г.Братск,прд Строитель (Центральный Ж/Р)",
+                                        "address_gar": "a9ee6259-67b5-41e5-a28f-780439c1370f",
                                         "date": "2022-09-14 20:12:00",
-                                        "is_europrotocol": true
+                                        "is_europrotocol": true,
+                                        "is_glonass_accident": false
                                     },
+                                    "claim_application_date": "2022-07-19 23:59:59",
                                     "decisions": {
                                         "items": [
                                             {
@@ -1408,6 +1416,8 @@
                                             }
                                         ]
                                     },
+                                    "is_offender_liable": false,
+                                    "is_transfer_right_claim": false,
                                     "insurer": {
                                         "name": "СПАО \"Ингосстрах\""
                                     },
@@ -1443,9 +1453,10 @@
                         },
                         "vehicle": {
                             "identifiers": {
+                                "vin": "EXAMPL0V1N1000000",
                                 "body": "KCA275-9673180",
                                 "chassis": "LFPVBM6819793",
-                                "vin": "EXAMPL0V1N1000000"
+                                "reg_num": "А332АВ177"
                             }
                         },
                         "drivers": {
@@ -1472,11 +1483,15 @@
             "statements": {
                 "items": [
                     {
+                        "vehicle_count": 2,
                         "accident": {
                             "address": "Иркутская обл.,г.Братск,прд Строитель (Центральный Ж/Р)",
+                            "address_gar": "0c5b2444-70a0-4932-980c-b4dc0d3f02b5",
                             "date": "2022-09-14 20:12:00",
-                            "is_europrotocol": true
+                            "is_europrotocol": true,
+                            "is_glonass_accident": false
                         },
+                        "claim_application_date": "2023-02-17 14:33:05",
                         "decisions": {
                             "items": [
                                 {
@@ -1494,6 +1509,8 @@
                                 }
                             ]
                         },
+                        "is_offender_liable": true,
+                        "is_transfer_right_claim": false,
                         "insurer": {
                             "name": "СПАО \"Ингосстрах\""
                         },

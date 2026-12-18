@@ -4,6 +4,33 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog][keepachangelog] and this project adheres to [Semantic Versioning][semver].
 
+## Unreleased
+
+### Added
+
+- Source `insurance.history.base.kasko`
+- Field with path `insurance_history.kasko.contracts.items[].contract.addendum_number_key`
+- Field with path `insurance_history.kasko.contracts.items[].statements.items[].is_accident_reported_without_police`
+- Field with path `insurance_history.kasko.contracts.items[].statements.items[].vehicle.identifiers.body`
+- Field with path `insurance_history.kasko.contracts.items[].statements.items[].culprit.vehicle.identifiers.*`
+- Field with path `insurance_history.kasko.contracts.items[].statements.items[].victim.vehicle.identifiers.*`
+- Field with path `insurance_history.kasko.contracts.items[].statements.items[].other_vehicles.items[].identifiers.*`
+- Field with path `insurance_history.kasko.statements.items[].accident.address`
+- Field with path `insurance_history.kasko.statements.items[].is_accident_reported_without_police`
+- Field with path `insurance_history.kasko.statements.items[].loss_types.items[].name`
+- Field with path `insurance_history.kasko.statements.items[].vehicle_damaged_parts.items[].name`
+- Field with path `insurance_history.kasko.statements.items[].vehicle.identifiers.body`
+- Field with path `insurance_history.kasko.statements.items[].vehicle.identifiers.chassis`
+- Field with path `insurance_history.kasko.statements.items[].culprit.vehicle.identifiers.*`
+- Field with path `insurance_history.kasko.statements.items[].victim.vehicle.identifiers.*`
+- Field with path `insurance_history.kasko.statements.items[].other_vehicles.items[].identifiers.*`
+
+### Changed
+
+- Field with path `insurance_history.date.update` also fillable by `insurance.history.base.kasko`
+- Field with path `insurance_history.kasko.actuality.date` also fillable by `insurance.history.base.kasko`
+- Existing KASKO statement/contract statement fields also fillable by `insurance.history.base.kasko`
+
 ## v5.39.0
 
 ### Added

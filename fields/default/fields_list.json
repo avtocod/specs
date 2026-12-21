@@ -3072,7 +3072,7 @@
     },
     {
         "path": "insurance_history.kasko.contracts.items[].statements.items[].decisions.items[].payments.items[].court_status",
-        "description": "История страхования КАСКО: Статус судебной выплаты",
+        "description": "История страхования КАСКО: Статус выплаты по отношению к суду",
         "types": [
             "string"
         ],

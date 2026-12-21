@@ -11408,26 +11408,20 @@
                                                 "additionalProperties": false,
                                                 "properties": {
                                                     "items": {
-                                                        "type": "object",
-                                                        "additionalProperties": false,
-                                                        "properties": {
-                                                            "items": {
-                                                                "type": "array",
-                                                                "items": {
-                                                                    "type": "object",
-                                                                    "additionalProperties": false,
-                                                                    "properties": {
-                                                                        "name": {
-                                                                            "description": "История страхования КАСКО: Наименование типа ущерба",
-                                                                            "type": [
-                                                                                "string",
-                                                                                "null"
-                                                                            ],
-                                                                            "fillable_by": [
-                                                                                "insurance.history.base.kasko"
-                                                                            ]
-                                                                        }
-                                                                    }
+                                                        "type": "array",
+                                                        "items": {
+                                                            "type": "object",
+                                                            "additionalProperties": false,
+                                                            "properties": {
+                                                                "name": {
+                                                                    "description": "История страхования КАСКО: Наименование типа ущерба",
+                                                                    "type": [
+                                                                        "string",
+                                                                        "null"
+                                                                    ],
+                                                                    "fillable_by": [
+                                                                        "insurance.history.base.kasko"
+                                                                    ]
                                                                 }
                                                             }
                                                         }
@@ -11439,26 +11433,20 @@
                                                 "additionalProperties": false,
                                                 "properties": {
                                                     "items": {
-                                                        "type": "object",
-                                                        "additionalProperties": false,
-                                                        "properties": {
-                                                            "items": {
-                                                                "type": "array",
-                                                                "items": {
-                                                                    "type": "object",
-                                                                    "additionalProperties": false,
-                                                                    "properties": {
-                                                                        "name": {
-                                                                            "description": "История страхования КАСКО: Наименование поврежденной части ТС",
-                                                                            "type": [
-                                                                                "string",
-                                                                                "null"
-                                                                            ],
-                                                                            "fillable_by": [
-                                                                                "insurance.history.base.kasko"
-                                                                            ]
-                                                                        }
-                                                                    }
+                                                        "type": "array",
+                                                        "items": {
+                                                            "type": "object",
+                                                            "additionalProperties": false,
+                                                            "properties": {
+                                                                "name": {
+                                                                    "description": "История страхования КАСКО: Наименование поврежденной части ТС",
+                                                                    "type": [
+                                                                        "string",
+                                                                        "null"
+                                                                    ],
+                                                                    "fillable_by": [
+                                                                        "insurance.history.base.kasko"
+                                                                    ]
                                                                 }
                                                             }
                                                         }

@@ -1559,6 +1559,9 @@
                         "insurer": {
                             "name": "САО \"ВСК\""
                         },
+                        "contract": {
+                            "addendum_number_key": "MBI237188641"
+                        },
                         "statements": {
                             "items": [
                                 {
@@ -1597,21 +1600,34 @@
                                     "is_offender_liable": false,
                                     "is_subrogation": false,
                                     "is_transfer_right_claim": false,
+                                    "is_accident_reported_without_police": false,
                                     "vehicle": {
                                         "identifiers": {
+                                            "vin": "EXAMPL0V1N1000000",
+                                            "body": "KCA275-9673180",
                                             "chassis": "LFPVBM6819793",
-                                            "reg_num": "А332АВ177",
-                                            "vin": "EXAMPL0V1N1000000"
+                                            "reg_num": "А332АВ177"
                                         }
                                     },
-                                    "other_vehicles": {
-                                        "items": [
-                                            {
-                                                "identifiers": {
-                                                    "reg_num": "A111AA196"
-                                                }
+                                    "culprit": {
+                                        "vehicle": {
+                                            "identifiers": {
+                                                "vin": "EXAMPL0V1N1000000",
+                                                "body": "KCA275-9673180",
+                                                "chassis": "LFPVBM6819793",
+                                                "reg_num": "А332АВ177"
                                             }
-                                        ]
+                                        }
+                                    },
+                                    "victim": {
+                                        "vehicle": {
+                                            "identifiers": {
+                                                "vin": "EXAMPL0V1N1000000",
+                                                "body": "KCA275-9673180",
+                                                "chassis": "LFPVBM6819793",
+                                                "reg_num": "А332АВ177"
+                                            }
+                                        }
                                     },
                                     "loss_types": {
                                         "items": [
@@ -1624,6 +1640,18 @@
                                         "items": [
                                             {
                                                 "name": "Иное"
+                                            }
+                                        ]
+                                    },
+                                    "other_vehicles": {
+                                        "items": [
+                                            {
+                                                "identifiers": {
+                                                    "vin": "EXAMPL0V1N1000000",
+                                                    "body": "KCA275-9673180",
+                                                    "chassis": "LFPVBM6819793",
+                                                    "reg_num": "A111AA196"
+                                                }
                                             }
                                         ]
                                     }
@@ -1697,7 +1725,8 @@
                         "vehicle_role": "contract_vehicle",
                         "accident": {
                             "date": "2019-10-24 07:40:00",
-                            "type": "ДТП"
+                            "type": "ДТП",
+                            "address": "г. Челябинск"
                         },
                         "decision": {
                             "description": "Выплата"
@@ -1727,11 +1756,60 @@
                         "is_offender_liable": false,
                         "is_subrogation": false,
                         "is_transfer_right_claim": false,
+                        "is_accident_reported_without_police": false,
                         "vehicle": {
                             "identifiers": {
-                                "reg_num": "А332АВ177",
-                                "vin": "EXAMPL0V1N1000000"
+                                "vin": "EXAMPL0V1N1000000",
+                                "body": "KCA275-9673180",
+                                "chassis": "LFPVBM6819793",
+                                "reg_num": "А332АВ177"
                             }
+                        },
+                        "culprit": {
+                            "vehicle": {
+                                "identifiers": {
+                                    "vin": "EXAMPL0V1N1000000",
+                                    "body": "KCA275-9673180",
+                                    "chassis": "LFPVBM6819793",
+                                    "reg_num": "А332АВ177"
+                                }
+                            }
+                        },
+                        "victim": {
+                            "vehicle": {
+                                "identifiers": {
+                                    "vin": "EXAMPL0V1N1000000",
+                                    "body": "KCA275-9673180",
+                                    "chassis": "LFPVBM6819793",
+                                    "reg_num": "А332АВ177"
+                                }
+                            }
+                        },
+                        "loss_types": {
+                            "items": [
+                                {
+                                    "name": "Ущерб ТС"
+                                }
+                            ]
+                        },
+                        "vehicle_damaged_parts": {
+                            "items": [
+                                {
+                                    "name": "Капот"
+                                }
+                            ]
+                        },
+                        "other_vehicles": {
+                            "items": [
+                                {
+                                    "identifiers": {
+                                        "vin": "EXAMPL0V1N1000000",
+                                        "body": "KCA275-9673180",
+                                        "chassis": "LFPVBM6819793",
+                                        "reg_num": "A111AA196"
+                                    }
+                                }
+                            ]
                         }
                     }
                 ]

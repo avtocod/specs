@@ -8564,10 +8564,12 @@
                             ],
                             "fillable_by": [
                                 "insurance.history.base",
-                                "insurance.history.base.osago"
+                                "insurance.history.base.osago",
+                                "insurance.history.base.kasko"
                             ]
                         }
-                    }
+                    },
+                    "additionalProperties": false
                 },
                 "osago": {
                     "type": "object",
@@ -9962,7 +9964,12 @@
                                         "2025-08-04 00:00:00"
                                     ],
                                     "fillable_by": [
-                                        "insurance.history.base"
+                                        "insurance.history.base",
+                                        "insurance.history.base.kasko"
+                                    ],
+                                    "type": [
+                                        "string",
+                                        "null"
                                     ]
                                 }
                             }
@@ -10028,6 +10035,22 @@
                                                     }
                                                 }
                                             },
+                                            "contract": {
+                                                "type": "object",
+                                                "additionalProperties": false,
+                                                "properties": {
+                                                    "addendum_number_key": {
+                                                        "description": "История страхования КАСКО: Ключ договора/дополнительного соглашения (contractAddendumNumberKey)",
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "fillable_by": [
+                                                            "insurance.history.base.kasko"
+                                                        ]
+                                                    }
+                                                }
+                                            },
                                             "statements": {
                                                 "type": "object",
                                                 "additionalProperties": false,
@@ -10048,7 +10071,8 @@
                                                                         1
                                                                     ],
                                                                     "fillable_by": [
-                                                                        "insurance.history.base"
+                                                                        "insurance.history.base",
+                                                                        "insurance.history.base.kasko"
                                                                     ]
                                                                 },
                                                                 "vehicle_role": {
@@ -10061,7 +10085,8 @@
                                                                         "contract_vehicle"
                                                                     ],
                                                                     "fillable_by": [
-                                                                        "insurance.history.base"
+                                                                        "insurance.history.base",
+                                                                        "insurance.history.base.kasko"
                                                                     ]
                                                                 },
                                                                 "accident": {
@@ -10078,7 +10103,8 @@
                                                                                 "2025-08-04 00:00:00"
                                                                             ],
                                                                             "fillable_by": [
-                                                                                "insurance.history.base"
+                                                                                "insurance.history.base",
+                                                                                "insurance.history.base.kasko"
                                                                             ]
                                                                         },
                                                                         "type": {
@@ -10091,7 +10117,8 @@
                                                                                 "ДТП"
                                                                             ],
                                                                             "fillable_by": [
-                                                                                "insurance.history.base"
+                                                                                "insurance.history.base",
+                                                                                "insurance.history.base.kasko"
                                                                             ]
                                                                         },
                                                                         "address": {
@@ -10101,7 +10128,8 @@
                                                                             ],
                                                                             "description": "История страхования КАСКО: Адрес страхового случая",
                                                                             "fillable_by": [
-                                                                                "insurance.history.base"
+                                                                                "insurance.history.base",
+                                                                                "insurance.history.base.kasko"
                                                                             ]
                                                                         }
                                                                     }
@@ -10120,7 +10148,8 @@
                                                                                 "СПАО \"Ингосстрах\""
                                                                             ],
                                                                             "fillable_by": [
-                                                                                "insurance.history.base"
+                                                                                "insurance.history.base",
+                                                                                "insurance.history.base.kasko"
                                                                             ]
                                                                         }
                                                                     }
@@ -10146,7 +10175,8 @@
                                                                                             false
                                                                                         ],
                                                                                         "fillable_by": [
-                                                                                            "insurance.history.base"
+                                                                                            "insurance.history.base",
+                                                                                            "insurance.history.base.kasko"
                                                                                         ]
                                                                                     },
                                                                                     "payments": {
@@ -10160,7 +10190,7 @@
                                                                                                     "additionalProperties": false,
                                                                                                     "properties": {
                                                                                                         "court_status": {
-                                                                                                            "description": "История страхования КАСКО: Статус судебной выплаты",
+                                                                                                            "description": "История страхования КАСКО: Статус выплаты по отношению к суду",
                                                                                                             "type": [
                                                                                                                 "string",
                                                                                                                 "null"
@@ -10169,7 +10199,8 @@
                                                                                                                 "Досудебная"
                                                                                                             ],
                                                                                                             "fillable_by": [
-                                                                                                                "insurance.history.base"
+                                                                                                                "insurance.history.base",
+                                                                                                                "insurance.history.base.kasko"
                                                                                                             ]
                                                                                                         },
                                                                                                         "settlement_type": {
@@ -10182,7 +10213,8 @@
                                                                                                                 "В денежной форме"
                                                                                                             ],
                                                                                                             "fillable_by": [
-                                                                                                                "insurance.history.base"
+                                                                                                                "insurance.history.base",
+                                                                                                                "insurance.history.base.kasko"
                                                                                                             ]
                                                                                                         },
                                                                                                         "reparation_info": {
@@ -10206,7 +10238,8 @@
                                                                                                                                     87404.67
                                                                                                                                 ],
                                                                                                                                 "fillable_by": [
-                                                                                                                                    "insurance.history.base"
+                                                                                                                                    "insurance.history.base",
+                                                                                                                                    "insurance.history.base.kasko"
                                                                                                                                 ]
                                                                                                                             }
                                                                                                                         }
@@ -10235,7 +10268,8 @@
                                                                         false
                                                                     ],
                                                                     "fillable_by": [
-                                                                        "insurance.history.base"
+                                                                        "insurance.history.base",
+                                                                        "insurance.history.base.kasko"
                                                                     ]
                                                                 },
                                                                 "is_subrogation": {
@@ -10249,7 +10283,8 @@
                                                                         false
                                                                     ],
                                                                     "fillable_by": [
-                                                                        "insurance.history.base"
+                                                                        "insurance.history.base",
+                                                                        "insurance.history.base.kasko"
                                                                     ]
                                                                 },
                                                                 "is_transfer_right_claim": {
@@ -10263,7 +10298,22 @@
                                                                         false
                                                                     ],
                                                                     "fillable_by": [
-                                                                        "insurance.history.base"
+                                                                        "insurance.history.base",
+                                                                        "insurance.history.base.kasko"
+                                                                    ]
+                                                                },
+                                                                "is_accident_reported_without_police": {
+                                                                    "description": "История страхования КАСКО: Признак оформления страхового случая без участия полиции",
+                                                                    "type": [
+                                                                        "boolean",
+                                                                        "null"
+                                                                    ],
+                                                                    "examples": [
+                                                                        true,
+                                                                        false
+                                                                    ],
+                                                                    "fillable_by": [
+                                                                        "insurance.history.base.kasko"
                                                                     ]
                                                                 },
                                                                 "vehicle": {
@@ -10274,6 +10324,34 @@
                                                                             "type": "object",
                                                                             "additionalProperties": false,
                                                                             "properties": {
+                                                                                "vin": {
+                                                                                    "description": "История страхования КАСКО: VIN застрахованного ТС по страховому случаю",
+                                                                                    "type": [
+                                                                                        "string",
+                                                                                        "null"
+                                                                                    ],
+                                                                                    "examples": [
+                                                                                        "XW7BF4FK90S129987"
+                                                                                    ],
+                                                                                    "fillable_by": [
+                                                                                        "insurance.history.base",
+                                                                                        "insurance.history.base.kasko"
+                                                                                    ]
+                                                                                },
+                                                                                "body": {
+                                                                                    "description": "История страхования КАСКО: Номер кузова застрахованного ТС по страховому случаю",
+                                                                                    "type": [
+                                                                                        "string",
+                                                                                        "null"
+                                                                                    ],
+                                                                                    "fillable_by": [
+                                                                                        "insurance.history.base",
+                                                                                        "insurance.history.base.kasko"
+                                                                                    ],
+                                                                                    "examples": [
+                                                                                        "KCA275-9673180"
+                                                                                    ]
+                                                                                },
                                                                                 "chassis": {
                                                                                     "description": "История страхования КАСКО: Номер шасси застрахованного ТС по страховому случаю",
                                                                                     "type": [
@@ -10281,10 +10359,11 @@
                                                                                         "null"
                                                                                     ],
                                                                                     "examples": [
-                                                                                        "СПАО \"Ингосстрах\""
+                                                                                        "LFPVBM6819793"
                                                                                     ],
                                                                                     "fillable_by": [
-                                                                                        "insurance.history.base"
+                                                                                        "insurance.history.base",
+                                                                                        "insurance.history.base.kasko"
                                                                                     ]
                                                                                 },
                                                                                 "reg_num": {
@@ -10297,53 +10376,149 @@
                                                                                         "Т333АХ38"
                                                                                     ],
                                                                                     "fillable_by": [
-                                                                                        "insurance.history.base"
-                                                                                    ]
-                                                                                },
-                                                                                "vin": {
-                                                                                    "description": "История страхования КАСКО: VIN застрахованного ТС по страховому случаю",
-                                                                                    "type": [
-                                                                                        "string",
-                                                                                        "null"
-                                                                                    ],
-                                                                                    "examples": [
-                                                                                        "XW7BF4FK90S129987"
-                                                                                    ],
-                                                                                    "fillable_by": [
-                                                                                        "insurance.history.base"
+                                                                                        "insurance.history.base",
+                                                                                        "insurance.history.base.kasko"
                                                                                     ]
                                                                                 }
                                                                             }
                                                                         }
                                                                     }
                                                                 },
-                                                                "other_vehicles": {
+                                                                "culprit": {
                                                                     "type": "object",
                                                                     "additionalProperties": false,
                                                                     "properties": {
-                                                                        "items": {
-                                                                            "type": "array",
-                                                                            "items": {
-                                                                                "type": "object",
-                                                                                "additionalProperties": false,
-                                                                                "properties": {
-                                                                                    "identifiers": {
-                                                                                        "type": "object",
-                                                                                        "additionalProperties": false,
-                                                                                        "properties": {
-                                                                                            "reg_num": {
-                                                                                                "description": "История страхования КАСКО: Госномер иного ТС по страховому случаю",
-                                                                                                "type": [
-                                                                                                    "string",
-                                                                                                    "null"
-                                                                                                ],
-                                                                                                "examples": [
-                                                                                                    "Т333АХ38"
-                                                                                                ],
-                                                                                                "fillable_by": [
-                                                                                                    "insurance.history.base"
-                                                                                                ]
-                                                                                            }
+                                                                        "vehicle": {
+                                                                            "type": "object",
+                                                                            "additionalProperties": false,
+                                                                            "properties": {
+                                                                                "identifiers": {
+                                                                                    "type": "object",
+                                                                                    "additionalProperties": false,
+                                                                                    "properties": {
+                                                                                        "vin": {
+                                                                                            "description": "История страхования КАСКО: VIN ТС виновника",
+                                                                                            "type": [
+                                                                                                "string",
+                                                                                                "null"
+                                                                                            ],
+                                                                                            "fillable_by": [
+                                                                                                "insurance.history.base.kasko"
+                                                                                            ],
+                                                                                            "examples": [
+                                                                                                "XW7BF4FK90S129987"
+                                                                                            ]
+                                                                                        },
+                                                                                        "body": {
+                                                                                            "description": "История страхования КАСКО: Номер кузова ТС виновника",
+                                                                                            "type": [
+                                                                                                "string",
+                                                                                                "null"
+                                                                                            ],
+                                                                                            "fillable_by": [
+                                                                                                "insurance.history.base.kasko"
+                                                                                            ],
+                                                                                            "examples": [
+                                                                                                "KCA275-9673180"
+                                                                                            ]
+                                                                                        },
+                                                                                        "chassis": {
+                                                                                            "description": "История страхования КАСКО: Номер шасси ТС виновника",
+                                                                                            "type": [
+                                                                                                "string",
+                                                                                                "null"
+                                                                                            ],
+                                                                                            "fillable_by": [
+                                                                                                "insurance.history.base.kasko"
+                                                                                            ],
+                                                                                            "examples": [
+                                                                                                "LFPVBM6819793"
+                                                                                            ]
+                                                                                        },
+                                                                                        "reg_num": {
+                                                                                            "description": "История страхования КАСКО: Госномер ТС виновника",
+                                                                                            "type": [
+                                                                                                "string",
+                                                                                                "null"
+                                                                                            ],
+                                                                                            "fillable_by": [
+                                                                                                "insurance.history.base.kasko"
+                                                                                            ],
+                                                                                            "examples": [
+                                                                                                "Т333АХ38"
+                                                                                            ]
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                },
+                                                                "victim": {
+                                                                    "type": "object",
+                                                                    "additionalProperties": false,
+                                                                    "properties": {
+                                                                        "vehicle": {
+                                                                            "type": "object",
+                                                                            "additionalProperties": false,
+                                                                            "properties": {
+                                                                                "identifiers": {
+                                                                                    "type": "object",
+                                                                                    "additionalProperties": false,
+                                                                                    "properties": {
+                                                                                        "vin": {
+                                                                                            "description": "История страхования КАСКО: VIN ТС потерпевшего",
+                                                                                            "type": [
+                                                                                                "string",
+                                                                                                "null"
+                                                                                            ],
+                                                                                            "fillable_by": [
+                                                                                                "insurance.history.base.kasko"
+                                                                                            ],
+                                                                                            "examples": [
+                                                                                                "XW7BF4FK90S129987",
+                                                                                                "EXAMPL0V1N1000000"
+                                                                                            ]
+                                                                                        },
+                                                                                        "body": {
+                                                                                            "description": "История страхования КАСКО: Номер кузова ТС потерпевшего",
+                                                                                            "type": [
+                                                                                                "string",
+                                                                                                "null"
+                                                                                            ],
+                                                                                            "fillable_by": [
+                                                                                                "insurance.history.base.kasko"
+                                                                                            ],
+                                                                                            "examples": [
+                                                                                                "KCA275-9673180"
+                                                                                            ]
+                                                                                        },
+                                                                                        "chassis": {
+                                                                                            "description": "История страхования КАСКО: Номер шасси ТС потерпевшего",
+                                                                                            "type": [
+                                                                                                "string",
+                                                                                                "null"
+                                                                                            ],
+                                                                                            "fillable_by": [
+                                                                                                "insurance.history.base.kasko"
+                                                                                            ],
+                                                                                            "examples": [
+                                                                                                "LFPVBM6819793"
+                                                                                            ]
+                                                                                        },
+                                                                                        "reg_num": {
+                                                                                            "description": "История страхования КАСКО: Госномер ТС потерпевшего",
+                                                                                            "type": [
+                                                                                                "string",
+                                                                                                "null"
+                                                                                            ],
+                                                                                            "fillable_by": [
+                                                                                                "insurance.history.base.kasko"
+                                                                                            ],
+                                                                                            "examples": [
+                                                                                                "Т333АХ38",
+                                                                                                "А332АВ177"
+                                                                                            ]
                                                                                         }
                                                                                     }
                                                                                 }
@@ -10366,13 +10541,16 @@
                                                                                         ],
                                                                                         "description": "История страхования КАСКО: Наименование типа ущерба",
                                                                                         "fillable_by": [
-                                                                                            "insurance.history.base"
+                                                                                            "insurance.history.base",
+                                                                                            "insurance.history.base.kasko"
                                                                                         ]
                                                                                     }
-                                                                                }
+                                                                                },
+                                                                                "additionalProperties": false
                                                                             }
                                                                         }
-                                                                    }
+                                                                    },
+                                                                    "additionalProperties": false
                                                                 },
                                                                 "vehicle_damaged_parts": {
                                                                     "type": "object",
@@ -10389,8 +10567,88 @@
                                                                                         ],
                                                                                         "description": "История страхования КАСКО: Наименование поврежденной части ТС",
                                                                                         "fillable_by": [
-                                                                                            "insurance.history.base"
+                                                                                            "insurance.history.base",
+                                                                                            "insurance.history.base.kasko"
                                                                                         ]
+                                                                                    }
+                                                                                },
+                                                                                "additionalProperties": false
+                                                                            }
+                                                                        }
+                                                                    },
+                                                                    "additionalProperties": false
+                                                                },
+                                                                "other_vehicles": {
+                                                                    "type": "object",
+                                                                    "additionalProperties": false,
+                                                                    "properties": {
+                                                                        "items": {
+                                                                            "type": "array",
+                                                                            "items": {
+                                                                                "type": "object",
+                                                                                "additionalProperties": false,
+                                                                                "properties": {
+                                                                                    "identifiers": {
+                                                                                        "type": "object",
+                                                                                        "additionalProperties": false,
+                                                                                        "properties": {
+                                                                                            "vin": {
+                                                                                                "description": "История страхования КАСКО: VIN иного ТС по страховому случаю",
+                                                                                                "type": [
+                                                                                                    "string",
+                                                                                                    "null"
+                                                                                                ],
+                                                                                                "fillable_by": [
+                                                                                                    "insurance.history.base",
+                                                                                                    "insurance.history.base.kasko"
+                                                                                                ],
+                                                                                                "examples": [
+                                                                                                    "XW7BF4FK90S129987"
+                                                                                                ]
+                                                                                            },
+                                                                                            "body": {
+                                                                                                "description": "История страхования КАСКО: Номер кузова иного ТС по страховому случаю",
+                                                                                                "type": [
+                                                                                                    "string",
+                                                                                                    "null"
+                                                                                                ],
+                                                                                                "fillable_by": [
+                                                                                                    "insurance.history.base",
+                                                                                                    "insurance.history.base.kasko"
+                                                                                                ],
+                                                                                                "examples": [
+                                                                                                    "KCA275-9673180"
+                                                                                                ]
+                                                                                            },
+                                                                                            "chassis": {
+                                                                                                "description": "История страхования КАСКО: Номер шасси иного ТС по страховому случаю",
+                                                                                                "type": [
+                                                                                                    "string",
+                                                                                                    "null"
+                                                                                                ],
+                                                                                                "fillable_by": [
+                                                                                                    "insurance.history.base",
+                                                                                                    "insurance.history.base.kasko"
+                                                                                                ],
+                                                                                                "examples": [
+                                                                                                    "LFPVBM6819793"
+                                                                                                ]
+                                                                                            },
+                                                                                            "reg_num": {
+                                                                                                "description": "История страхования КАСКО: Госномер иного ТС по страховому случаю",
+                                                                                                "type": [
+                                                                                                    "string",
+                                                                                                    "null"
+                                                                                                ],
+                                                                                                "examples": [
+                                                                                                    "Т333АХ38"
+                                                                                                ],
+                                                                                                "fillable_by": [
+                                                                                                    "insurance.history.base",
+                                                                                                    "insurance.history.base.kasko"
+                                                                                                ]
+                                                                                            }
+                                                                                        }
                                                                                     }
                                                                                 }
                                                                             }
@@ -10693,7 +10951,8 @@
                                                     1
                                                 ],
                                                 "fillable_by": [
-                                                    "insurance.history.base"
+                                                    "insurance.history.base",
+                                                    "insurance.history.base.kasko"
                                                 ]
                                             },
                                             "vehicle_role": {
@@ -10706,7 +10965,8 @@
                                                     "contract_vehicle"
                                                 ],
                                                 "fillable_by": [
-                                                    "insurance.history.base"
+                                                    "insurance.history.base",
+                                                    "insurance.history.base.kasko"
                                                 ]
                                             },
                                             "accident": {
@@ -10723,7 +10983,8 @@
                                                             "2025-08-04 00:00:00"
                                                         ],
                                                         "fillable_by": [
-                                                            "insurance.history.base"
+                                                            "insurance.history.base",
+                                                            "insurance.history.base.kasko"
                                                         ]
                                                     },
                                                     "type": {
@@ -10736,7 +10997,18 @@
                                                             "ДТП"
                                                         ],
                                                         "fillable_by": [
-                                                            "insurance.history.base"
+                                                            "insurance.history.base",
+                                                            "insurance.history.base.kasko"
+                                                        ]
+                                                    },
+                                                    "address": {
+                                                        "description": "История страхования КАСКО: Адрес страхового случая",
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "fillable_by": [
+                                                            "insurance.history.base.kasko"
                                                         ]
                                                     }
                                                 }
@@ -10755,7 +11027,8 @@
                                                             "СПАО \"Ингосстрах\""
                                                         ],
                                                         "fillable_by": [
-                                                            "insurance.history.base"
+                                                            "insurance.history.base",
+                                                            "insurance.history.base.kasko"
                                                         ]
                                                     }
                                                 }
@@ -10781,7 +11054,8 @@
                                                                         false
                                                                     ],
                                                                     "fillable_by": [
-                                                                        "insurance.history.base"
+                                                                        "insurance.history.base",
+                                                                        "insurance.history.base.kasko"
                                                                     ]
                                                                 },
                                                                 "payments": {
@@ -10804,7 +11078,8 @@
                                                                                             "Досудебная"
                                                                                         ],
                                                                                         "fillable_by": [
-                                                                                            "insurance.history.base"
+                                                                                            "insurance.history.base",
+                                                                                            "insurance.history.base.kasko"
                                                                                         ]
                                                                                     },
                                                                                     "settlement_type": {
@@ -10817,7 +11092,8 @@
                                                                                             "В денежной форме"
                                                                                         ],
                                                                                         "fillable_by": [
-                                                                                            "insurance.history.base"
+                                                                                            "insurance.history.base",
+                                                                                            "insurance.history.base.kasko"
                                                                                         ]
                                                                                     },
                                                                                     "reparation_info": {
@@ -10841,7 +11117,8 @@
                                                                                                                 87404.67
                                                                                                             ],
                                                                                                             "fillable_by": [
-                                                                                                                "insurance.history.base"
+                                                                                                                "insurance.history.base",
+                                                                                                                "insurance.history.base.kasko"
                                                                                                             ]
                                                                                                         }
                                                                                                     }
@@ -10870,7 +11147,8 @@
                                                     false
                                                 ],
                                                 "fillable_by": [
-                                                    "insurance.history.base"
+                                                    "insurance.history.base",
+                                                    "insurance.history.base.kasko"
                                                 ]
                                             },
                                             "is_subrogation": {
@@ -10884,7 +11162,8 @@
                                                     false
                                                 ],
                                                 "fillable_by": [
-                                                    "insurance.history.base"
+                                                    "insurance.history.base",
+                                                    "insurance.history.base.kasko"
                                                 ]
                                             },
                                             "is_transfer_right_claim": {
@@ -10898,7 +11177,22 @@
                                                     false
                                                 ],
                                                 "fillable_by": [
-                                                    "insurance.history.base"
+                                                    "insurance.history.base",
+                                                    "insurance.history.base.kasko"
+                                                ]
+                                            },
+                                            "is_accident_reported_without_police": {
+                                                "description": "История страхования КАСКО: Признак оформления страхового случая без участия полиции",
+                                                "type": [
+                                                    "boolean",
+                                                    "null"
+                                                ],
+                                                "examples": [
+                                                    true,
+                                                    false
+                                                ],
+                                                "fillable_by": [
+                                                    "insurance.history.base.kasko"
                                                 ]
                                             },
                                             "vehicle": {
@@ -10909,19 +11203,6 @@
                                                         "type": "object",
                                                         "additionalProperties": false,
                                                         "properties": {
-                                                            "reg_num": {
-                                                                "description": "История страхования КАСКО: Госномер застрахованного ТС по страховому случаю",
-                                                                "type": [
-                                                                    "string",
-                                                                    "null"
-                                                                ],
-                                                                "examples": [
-                                                                    "Т333АХ38"
-                                                                ],
-                                                                "fillable_by": [
-                                                                    "insurance.history.base"
-                                                                ]
-                                                            },
                                                             "vin": {
                                                                 "description": "История страхования КАСКО: VIN застрахованного ТС по страховому случаю",
                                                                 "type": [
@@ -10932,8 +11213,314 @@
                                                                     "XW7BF4FK90S129987"
                                                                 ],
                                                                 "fillable_by": [
-                                                                    "insurance.history.base"
+                                                                    "insurance.history.base",
+                                                                    "insurance.history.base.kasko"
                                                                 ]
+                                                            },
+                                                            "body": {
+                                                                "description": "История страхования КАСКО: Номер кузова застрахованного ТС по страховому случаю",
+                                                                "type": [
+                                                                    "string",
+                                                                    "null"
+                                                                ],
+                                                                "fillable_by": [
+                                                                    "insurance.history.base",
+                                                                    "insurance.history.base.kasko"
+                                                                ],
+                                                                "examples": [
+                                                                    "KCA275-9673180"
+                                                                ]
+                                                            },
+                                                            "chassis": {
+                                                                "description": "История страхования КАСКО: Номер шасси застрахованного ТС по страховому случаю",
+                                                                "type": [
+                                                                    "string",
+                                                                    "null"
+                                                                ],
+                                                                "fillable_by": [
+                                                                    "insurance.history.base",
+                                                                    "insurance.history.base.kasko"
+                                                                ],
+                                                                "examples": [
+                                                                    "LFPVBM6819793"
+                                                                ]
+                                                            },
+                                                            "reg_num": {
+                                                                "description": "История страхования КАСКО: Госномер застрахованного ТС по страховому случаю",
+                                                                "type": [
+                                                                    "string",
+                                                                    "null"
+                                                                ],
+                                                                "examples": [
+                                                                    "Т333АХ38"
+                                                                ],
+                                                                "fillable_by": [
+                                                                    "insurance.history.base",
+                                                                    "insurance.history.base.kasko"
+                                                                ]
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            "culprit": {
+                                                "type": "object",
+                                                "additionalProperties": false,
+                                                "properties": {
+                                                    "vehicle": {
+                                                        "type": "object",
+                                                        "additionalProperties": false,
+                                                        "properties": {
+                                                            "identifiers": {
+                                                                "type": "object",
+                                                                "additionalProperties": false,
+                                                                "properties": {
+                                                                    "vin": {
+                                                                        "description": "История страхования КАСКО: VIN ТС виновника",
+                                                                        "type": [
+                                                                            "string",
+                                                                            "null"
+                                                                        ],
+                                                                        "fillable_by": [
+                                                                            "insurance.history.base.kasko"
+                                                                        ],
+                                                                        "examples": [
+                                                                            "XW7BF4FK90S129987"
+                                                                        ]
+                                                                    },
+                                                                    "body": {
+                                                                        "description": "История страхования КАСКО: Номер кузова ТС виновника",
+                                                                        "type": [
+                                                                            "string",
+                                                                            "null"
+                                                                        ],
+                                                                        "fillable_by": [
+                                                                            "insurance.history.base.kasko"
+                                                                        ],
+                                                                        "examples": [
+                                                                            "KCA275-9673180"
+                                                                        ]
+                                                                    },
+                                                                    "chassis": {
+                                                                        "description": "История страхования КАСКО: Номер шасси ТС виновника",
+                                                                        "type": [
+                                                                            "string",
+                                                                            "null"
+                                                                        ],
+                                                                        "fillable_by": [
+                                                                            "insurance.history.base.kasko"
+                                                                        ],
+                                                                        "examples": [
+                                                                            "LFPVBM6819793"
+                                                                        ]
+                                                                    },
+                                                                    "reg_num": {
+                                                                        "description": "История страхования КАСКО: Госномер ТС виновника",
+                                                                        "type": [
+                                                                            "string",
+                                                                            "null"
+                                                                        ],
+                                                                        "fillable_by": [
+                                                                            "insurance.history.base.kasko"
+                                                                        ],
+                                                                        "examples": [
+                                                                            "Т333АХ38"
+                                                                        ]
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            "victim": {
+                                                "type": "object",
+                                                "additionalProperties": false,
+                                                "properties": {
+                                                    "vehicle": {
+                                                        "type": "object",
+                                                        "additionalProperties": false,
+                                                        "properties": {
+                                                            "identifiers": {
+                                                                "type": "object",
+                                                                "additionalProperties": false,
+                                                                "properties": {
+                                                                    "vin": {
+                                                                        "description": "История страхования КАСКО: VIN ТС потерпевшего",
+                                                                        "type": [
+                                                                            "string",
+                                                                            "null"
+                                                                        ],
+                                                                        "fillable_by": [
+                                                                            "insurance.history.base.kasko"
+                                                                        ],
+                                                                        "examples": [
+                                                                            "XW7BF4FK90S129987"
+                                                                        ]
+                                                                    },
+                                                                    "body": {
+                                                                        "description": "История страхования КАСКО: Номер кузова ТС потерпевшего",
+                                                                        "type": [
+                                                                            "string",
+                                                                            "null"
+                                                                        ],
+                                                                        "fillable_by": [
+                                                                            "insurance.history.base.kasko"
+                                                                        ],
+                                                                        "examples": [
+                                                                            "KCA275-9673180"
+                                                                        ]
+                                                                    },
+                                                                    "chassis": {
+                                                                        "description": "История страхования КАСКО: Номер шасси ТС потерпевшего",
+                                                                        "type": [
+                                                                            "string",
+                                                                            "null"
+                                                                        ],
+                                                                        "fillable_by": [
+                                                                            "insurance.history.base.kasko"
+                                                                        ],
+                                                                        "examples": [
+                                                                            "LFPVBM6819793"
+                                                                        ]
+                                                                    },
+                                                                    "reg_num": {
+                                                                        "description": "История страхования КАСКО: Госномер ТС потерпевшего",
+                                                                        "type": [
+                                                                            "string",
+                                                                            "null"
+                                                                        ],
+                                                                        "fillable_by": [
+                                                                            "insurance.history.base.kasko"
+                                                                        ],
+                                                                        "examples": [
+                                                                            "Т333АХ38"
+                                                                        ]
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            "loss_types": {
+                                                "type": "object",
+                                                "additionalProperties": false,
+                                                "properties": {
+                                                    "items": {
+                                                        "type": "array",
+                                                        "items": {
+                                                            "type": "object",
+                                                            "additionalProperties": false,
+                                                            "properties": {
+                                                                "name": {
+                                                                    "description": "История страхования КАСКО: Наименование типа ущерба",
+                                                                    "type": [
+                                                                        "string",
+                                                                        "null"
+                                                                    ],
+                                                                    "fillable_by": [
+                                                                        "insurance.history.base.kasko"
+                                                                    ]
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            "vehicle_damaged_parts": {
+                                                "type": "object",
+                                                "additionalProperties": false,
+                                                "properties": {
+                                                    "items": {
+                                                        "type": "array",
+                                                        "items": {
+                                                            "type": "object",
+                                                            "additionalProperties": false,
+                                                            "properties": {
+                                                                "name": {
+                                                                    "description": "История страхования КАСКО: Наименование поврежденной части ТС",
+                                                                    "type": [
+                                                                        "string",
+                                                                        "null"
+                                                                    ],
+                                                                    "fillable_by": [
+                                                                        "insurance.history.base.kasko"
+                                                                    ]
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            "other_vehicles": {
+                                                "type": "object",
+                                                "additionalProperties": false,
+                                                "properties": {
+                                                    "items": {
+                                                        "type": "array",
+                                                        "items": {
+                                                            "type": "object",
+                                                            "additionalProperties": false,
+                                                            "properties": {
+                                                                "identifiers": {
+                                                                    "type": "object",
+                                                                    "additionalProperties": false,
+                                                                    "properties": {
+                                                                        "vin": {
+                                                                            "description": "История страхования КАСКО: VIN иного ТС по страховому случаю",
+                                                                            "type": [
+                                                                                "string",
+                                                                                "null"
+                                                                            ],
+                                                                            "fillable_by": [
+                                                                                "insurance.history.base.kasko"
+                                                                            ],
+                                                                            "examples": [
+                                                                                "XW7BF4FK90S129987"
+                                                                            ]
+                                                                        },
+                                                                        "body": {
+                                                                            "description": "История страхования КАСКО: Номер кузова иного ТС по страховому случаю",
+                                                                            "type": [
+                                                                                "string",
+                                                                                "null"
+                                                                            ],
+                                                                            "fillable_by": [
+                                                                                "insurance.history.base.kasko"
+                                                                            ],
+                                                                            "examples": [
+                                                                                "KCA275-9673180"
+                                                                            ]
+                                                                        },
+                                                                        "chassis": {
+                                                                            "description": "История страхования КАСКО: Номер шасси иного ТС по страховому случаю",
+                                                                            "type": [
+                                                                                "string",
+                                                                                "null"
+                                                                            ],
+                                                                            "fillable_by": [
+                                                                                "insurance.history.base.kasko"
+                                                                            ],
+                                                                            "examples": [
+                                                                                "LFPVBM6819793"
+                                                                            ]
+                                                                        },
+                                                                        "reg_num": {
+                                                                            "description": "История страхования КАСКО: Госномер иного ТС по страховому случаю",
+                                                                            "type": [
+                                                                                "string",
+                                                                                "null"
+                                                                            ],
+                                                                            "fillable_by": [
+                                                                                "insurance.history.base.kasko"
+                                                                            ],
+                                                                            "examples": [
+                                                                                "Т333АХ38"
+                                                                            ]
+                                                                        }
+                                                                    }
+                                                                }
                                                             }
                                                         }
                                                     }
